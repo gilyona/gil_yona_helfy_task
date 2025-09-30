@@ -57,7 +57,7 @@ const TaskList = ({tasks,onEditTask,onDeleteTask,onToggleCompletion,isLoading}) 
                     </button>
                 )}
 
-                <div className="carousel-track">
+                <div className="carousel-track" >
                     {visibleTasks.map(task=>(
                         <TaskItem
                             key={task.id}
